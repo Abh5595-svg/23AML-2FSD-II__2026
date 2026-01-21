@@ -1,0 +1,19 @@
+/* RESET FILE: 
+  Removes default Vite constraints to allow 
+  Bootstrap to occupy the full screen width.
+*/
+
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  /* Removes the flex centering that caused the white gaps */
+  display: block !important; 
+}
+
+#root {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
